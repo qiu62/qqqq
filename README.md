@@ -1,0 +1,74 @@
+# heytea-diy
+喜茶免抓包自定义喜帖上传
+
+## 📺 项目简介
+喜茶免抓包自定义喜帖上传
+
+本软件仅供学习交流使用，不得用于任何非法用途。
+
+请合理使用，禁止用于违法用途。
+
+使用者应遵守相关法律法规，承担使用本软件产生的一切后果。
+
+开发者不对因使用本软件而产生的任何损失或法律责任负责。
+
+## 🚀 在线运行
+可以直接在 GitHub 上运行可视化版本( 对网络连通性要求很高 )
+
+运行方式: 本界面右上角 Use this template -> Open in a codespace
+
+之后等待 Codespace 初始化完成， 启动后会自动安装一些环境依赖
+
+过程可能会比较久， 请耐心等待
+
+等网页编辑器初始化完成后，终端执行会自动执行 npm start
+
+(1)此时浏览器右下角会弹出提示，点击在浏览器中打开
+
+(2)或者在页面中下方，点击终端右边的端口tab，点击转发地址
+
+即可使用可视化操作页面
+
+
+## 🚀 快速部署
+
+选择以下平台，点击一键部署按钮，即可快速创建自己的实例：
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSsoutnn%2Fheytea-diy)
+
+或者访问 https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FSsoutnn%2Fheytea-diy
+
+## 🚀 其他快速部署方式
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Ssoutnn/heytea-diy)  
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Ssoutnn/heytea-diy)
+
+## 🚨 重要声明
+
+- 本项目仅供学习和个人使用
+- 请勿将部署的实例用于商业用途或公开服务
+- 如因公开分享导致的任何法律问题，用户需自行承担责任
+- 项目开发者不对用户的使用行为承担任何法律责任
+
+
+## 📋 详细部署指南
+
+### Vercel
+
+1. Fork 或克隆本仓库到您的 GitHub/GitLab 账户
+2. 登录 [Vercel](https://vercel.com/)，点击"New Project"
+3. 导入您的仓库，使用默认设置
+4. 点击"Deploy"
+5. 出现预览画面，点击即可使用，可保存网址，方便下次使用
+
+
+### Cloudflare Pages
+
+1. Fork 或克隆本仓库到您的 GitHub 账户
+2. 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)，进入 Pages 服务
+3. 点击"创建项目"，连接您的 GitHub 仓库
+4. 使用以下设置：
+   - 构建命令：留空（无需构建）
+   - 输出目录：留空（默认为根目录）
+5. 点击"保存并部署"
+
